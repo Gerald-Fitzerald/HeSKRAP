@@ -1,0 +1,13 @@
+project_id = "ljubhbcagxrkwbasvpvo"
+
+[functions.form-inspect]
+verify_jwt = false
+
+[functions.find-contact-form]
+verify_jwt = false
+
+[functions.site-audit]
+verify_jwt = false
+
+[functions.submit-form]
+verify_jwt = false
